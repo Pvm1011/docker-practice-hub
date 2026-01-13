@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Docker Practice Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Docker Practice Lab</h1>
+
+<a href="https://github.com/YOUR_USERNAME/docker-practice-hub" class="btn" target="_blank">
+View on GitHub
+</a>
+
+<br><br>
+<a href="index.html" class="btn">Back to Home</a>
+</header>
+
+<div class="container">
+
+<h2>📦 Docker Volumes</h2>
+
+<div class="q">
+<p>1. Create a volume called mydata and mount it in MySQL.</p>
+<button onclick="toggle(this)">Hint</button>
+<div class="hint">docker volume create mydata, -v mydata:/var/lib/mysql</div>
+<textarea data-id="v1"></textarea>
+</div>
+
+<div class="q">
+<p>2. Backup a Docker volume into a tar file.</p>
+<button onclick="toggle(this)">Hint</button>
+<div class="hint">docker run --rm -v mydata:/data -v $(pwd):/backup busybox tar cvf</div>
+<textarea data-id="v2"></textarea>
+</div>
+
+<h2>📂 Docker Bind Mounts</h2>
+
+<div class="q">
+<p>1. Bind mount ./website into Nginx.</p>
+<button onclick="toggle(this)">Hint</button>
+<div class="hint">-v $(pwd)/website:/usr/share/nginx/html</div>
+<textarea data-id="b1"></textarea>
+</div>
+
+<div class="q">
+<p>2. Mount logs folder for app logs.</p>
+<button onclick="toggle(this)">Hint</button>
+<div class="hint">-v $(pwd)/logs:/var/log/app</div>
+<textarea data-id="b2"></textarea>
+</div>
+
+</div>
+
+<script>
+function toggle(btn){
+  let h=btn.nextElementSibling;
+  h.style.display=h.style.display=="block"?"none":"block";
+}
+
+document.querySelectorAll("textarea").forEach(t=>{
+  let id=t.dataset.id;
+  t.value=localStorage.getItem(id)||"";
+  t.oninput=()=>localStorage.setItem(id,t.value);
+});
+</script>
+
+</body>
+</html>

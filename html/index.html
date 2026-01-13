@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Docker Storage Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Welcome to Docker Practice Questions</h1>
+<p>Docker Volumes & Docker Bind Mounts Learning Platform</p>
+<span>Made by- Pranav Mane</span>
+
+<a href="https://github.com/Pvm1011/Docker-platform" class="btn" target="_blank">
+View on GitHub
+</a>
+
+<br><br>
+<a href="practice.html" class="btn">Start Practicing</a>
+</header>
+
+<section class="box">
+<h2>📦 What are Docker Volumes?</h2>
+<p>
+Docker volumes are storage locations managed by Docker itself.  
+They are used to store container data safely outside the container’s lifecycle.
+When a container is deleted, the volume data still remains.
+Volumes are optimized for Docker and are commonly used for databases like MySQL, PostgreSQL, etc.
+</p>
+</section>
+
+<section class="box">
+<h2>📂 What are Docker Bind Mounts?</h2>
+<p>
+Bind mounts link a real folder from your computer directly into a container.
+Whatever you change on your computer appears instantly inside the container.
+Bind mounts are used in development when editing code, configuration files, or logs.
+</p>
+</section>
+
+<section class="box">
+<h2>⚖ Docker Volumes vs Bind Mounts</h2>
+
+<table>
+<tr><th>Docker Volumes</th><th>Bind Mounts</th></tr>
+<tr><td>Managed by Docker</td><td>Managed by Host OS</td></tr>
+<tr><td>More secure</td><td>Less secure</td></tr>
+<tr><td>Better performance</td><td>Depends on filesystem</td></tr>
+<tr><td>Ideal for databases</td><td>Ideal for code & configs</td></tr>
+<tr><td>Stored inside Docker area</td><td>Stored in real system folders</td></tr>
+</table>
+
+</section>
+
+<footer>
+© 2026 | Docker Practice Hub | Created by Pranav
+</footer>
+
+</body>
+</html>
